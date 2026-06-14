@@ -1,0 +1,14 @@
+Sistema operativo:
+Administra los recursos del computador y permite ejecutar programas.
+
+Node.js:
+Permite ejecutar JavaScript fuera del navegador y crear servidores.
+
+Aplicación server.js:
+Contiene el código que define las rutas y respuestas del servidor.
+
+Puerto:
+Canal de comunicación por donde el servidor recibe solicitudes. Se utiliza el puerto 3000.
+
+Logs:
+Registros que almacenan eventos y actividades del servidor para monitoreo y solución de errores.
